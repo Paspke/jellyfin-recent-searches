@@ -16,7 +16,20 @@ Für Jellyfin 12, getestet mit 12.0 und 12.4. Die Oberfläche gibt es auf Deutsc
 
 ## Installation
 
-1. `recent-searches_<version>.zip` in einen neuen Ordner `Recent Searches` im `plugins`-Ordner von Jellyfin entpacken. Im offiziellen Docker-Image ist das `/config/plugins`.
+**Über den Jellyfin-Katalog**
+
+1. *Dashboard > Plugins > Repositories verwalten* öffnen und diese Adresse hinzufügen:
+
+   ```
+   https://raw.githubusercontent.com/Paspke/jellyfin-recent-searches/main/manifest.json
+   ```
+
+2. „Recent Searches“ in der Plugin-Liste installieren.
+3. Jellyfin neu starten und die Seite im Browser neu laden.
+
+**Von Hand**
+
+1. Die ZIP-Datei des [neuesten Releases](https://github.com/Paspke/jellyfin-recent-searches/releases/latest) herunterladen und in einen neuen Ordner `Recent Searches` im `plugins`-Ordner von Jellyfin entpacken. Im offiziellen Docker-Image ist das `/config/plugins`.
 2. Jellyfin neu starten und die Seite im Browser neu laden.
 
 ## Gut zu wissen
