@@ -1,4 +1,4 @@
-# Jellyfin Recent Searches
+# Recent Searches
 
 **English** · [Deutsch](README.de.md)
 
